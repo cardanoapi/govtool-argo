@@ -6,13 +6,13 @@
 services:
   backend:
     image:
-      tag: b9dbdc0ebca0430df726a254df7852f5f88f134f
+      tag: a9f241ff72a652eb5bea4b4003dbfab844f85ad4
   frontend:
     image:
-      tag: b9dbdc0ebca0430df726a254df7852f5f88f134f
+      tag: a9f241ff72a652eb5bea4b4003dbfab844f85ad4
   metadata:
     image:
-      tag: b9dbdc0ebca0430df726a254df7852f5f88f134f
+      tag: a9f241ff72a652eb5bea4b4003dbfab844f85ad4
   pdf:
     image:
-      tag: b9dbdc0ebca0430df726a254df7852f5f88f134f
+      tag: a9f241ff72a652eb5bea4b4003dbfab844f85ad4
