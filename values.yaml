@@ -35,6 +35,8 @@ services:
       GOVTOOL_PDF_API_URL: http://govtool-pdf/api
       GOVTOOL_SENTRY_ENV: test
       IPFS_GATEWAY: "https://ipfs.io/ipfs"
+      # The public origin, for canonical, og:url, og:image and the sitemap.
+      GOVTOOL_SITE_URL: "https://k8s.dev.gov.tools"
     secretEnv:
       - name: GOVTOOL_DBSYNC_PASSWORD
         secret: govtool-v3-app
@@ -72,6 +74,12 @@ services:
       VITE_IS_CIP179_ENABLED: "true"
       VITE_PDF_API_URL: "https://k8s.dev.gov.tools/pdf"
       VITE_IPFS_GATEWAY: "https://ipfs.io/ipfs"
+      # Page tags and preview cards from the backend's /seo routes. A full
+      # name: nginx's resolver ignores the cluster's search domains.
+      SEO_BACKEND_URL: "http://govtool-backend.{{ .Values.global.namespace }}.svc.cluster.local"
+      SITE_URL: "https://k8s.dev.gov.tools"
+      # Keeps test sites out of search results; link previews still work.
+      SEO_NOINDEX: "true"
     resources:
       requests:
         cpu: 50m

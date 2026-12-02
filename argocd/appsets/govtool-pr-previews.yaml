@@ -42,12 +42,15 @@ spec:
               backend:
                 image:
                   tag: "{{ .head_sha }}"
+                env:
+                  GOVTOOL_SITE_URL: "https://{{ .host }}"
               frontend:
                 image:
                   tag: "{{ .head_sha }}"
                 env:
                   VITE_BASE_URL: "https://{{ .host }}/api"
                   VITE_PDF_API_URL: "https://{{ .host }}/pdf"
+                  SITE_URL: "https://{{ .host }}"
               metadata:
                 image:
                   tag: "{{ .head_sha }}"
