@@ -6,13 +6,13 @@
 services:
   backend:
     image:
-      tag: 627573113774a8c26b64852489bc8da011369842
+      tag: 27368e1ba1968824fa93eba49a97a7153d2eb007
   frontend:
     image:
-      tag: 627573113774a8c26b64852489bc8da011369842
+      tag: 27368e1ba1968824fa93eba49a97a7153d2eb007
   metadata:
     image:
-      tag: 627573113774a8c26b64852489bc8da011369842
+      tag: 27368e1ba1968824fa93eba49a97a7153d2eb007
   pdf:
     image:
-      tag: 627573113774a8c26b64852489bc8da011369842
+      tag: 27368e1ba1968824fa93eba49a97a7153d2eb007
